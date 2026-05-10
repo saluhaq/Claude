@@ -7,7 +7,7 @@ A workspace for experimenting with Claude Code.
 Clone this repository and open it in your terminal:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/saluhaq/Claude.git
 cd Claude
 ```
 
